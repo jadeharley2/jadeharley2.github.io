@@ -2,52 +2,52 @@
     "files": [
         {
             "path": "data/core.data.zip",
-            "sha256": "8010cd57f47316ceadb525ef9075e2397cebf2bbe002fd946ea20c53d16d0d11",
+            "sha256": "3756ae0ece9bcebe94881b0f2456a7befb6251785a0baadd14d2cefa7888af78",
             "type": "module"
         },
         {
             "path": "data/core.materials.zip",
-            "sha256": "5ed5b54e6748366ac5feb31426c7e730730b14d1b288898220c3fd4ec7fbb600",
+            "sha256": "65c23c882d97055ea271d7ea94e5c60013d18949dd41a26c64e40511248173cf",
             "type": "module"
         },
         {
             "path": "data/core.misc.zip",
-            "sha256": "c8e157826e9fb614fe6074d2380764d91750cb8aa1208757882f3f4c5b5effa7",
+            "sha256": "1455a5f3784b8a5a6f7db5772d0e6cbddd92ec94bee47e20156b43bb1c02d929",
             "type": "module"
         },
         {
             "path": "data/core.models.block.zip",
-            "sha256": "7a322fbfbab028dc6be109cf858beff61fc19f84ba1532a2067f2952522662fc",
+            "sha256": "333a8cd805130aa82fb88de7f742524ab06920d22ec6eb55251e7e3188f86032",
             "type": "module"
         },
         {
             "path": "data/core.models.zip",
-            "sha256": "50858ff6d2f28fd928a08af51e32eff5b802447fd21e4d5ad1a6cf7475be1628",
+            "sha256": "0c40eadd2b02ea00b3993b8cf717e6a25c5b7cfbef8501f1c2e5c183bf9502c8",
             "type": "module"
         },
         {
             "path": "data/core.scenes.zip",
-            "sha256": "cde8e7cd73aa1ee668ae87364aaff782a9516c283c3b8573e758d7382f743a52",
+            "sha256": "73ca7dc0bfff228a4fa92b15b49e797c331210e7e574e6521f0bdf4a182b403d",
             "type": "module"
         },
         {
             "path": "data/core.sounds.zip",
-            "sha256": "1ed1cf06672a5f1787270e7289a8e44296c20b143e3adfc3ee3c1b1b44319904",
+            "sha256": "591a00e6c24bfec22a85007bb6d7f3d2d9a289f1b6ac60315bab5735d43a65a0",
             "type": "module"
         },
         {
             "path": "bin/CST.console.exe",
-            "sha256": "bf31400f902c1f24d8b4cb0aab6b15cddf5f6f49a921289089f4db10353283a5",
+            "sha256": "11158ded7022da7958672fcc0279ca30f3d0d2dd1161257b13089d827e60d045",
             "type": "bin"
         },
         {
             "path": "bin/CST.exe",
-            "sha256": "c42f86750fc22592689d489bb7070942a712e83d216be6764953877e1d49f5fc",
+            "sha256": "df0dedf3115a1d3627aa8bc7748df69573be892458212bbbda9196f11ca2ccb7",
             "type": "bin"
         },
         {
             "path": "bin/CST.pck",
-            "sha256": "622a1d3f911be78c8d42765482240db6d7e4705f4068c638017f5e999c587e16",
+            "sha256": "76425e12872fa6c54528a15a80df26c5c1d302fd12e05825a44abb2aae4e8a8c",
             "type": "bin"
         },
         {
@@ -87,9 +87,9 @@
         },
         {
             "path": "bin/voxellib.windows.template_debug.x86_64.dll",
-            "sha256": "8deb3f46cb0d4c57bd2a212d2b1e907f3632ade593ea004da8b0faac23a1fe20",
+            "sha256": "6a8e7761a21c1b5f23f7623fb76af3500d7db8c52fed67c93b37c8a806f07666",
             "type": "bin"
         }
     ],
-    "version": "0.2.76.0"
+    "version": "0.2.81.0"
 }
