@@ -37,17 +37,17 @@
         },
         {
             "path": "bin/CST.console.exe",
-            "sha256": "11158ded7022da7958672fcc0279ca30f3d0d2dd1161257b13089d827e60d045",
+            "sha256": "2db04c166869ebde1b4641ffb0459ab4bd1ea5083dcca248744b8da5f36d9ded",
             "type": "bin"
         },
         {
             "path": "bin/CST.exe",
-            "sha256": "df0dedf3115a1d3627aa8bc7748df69573be892458212bbbda9196f11ca2ccb7",
+            "sha256": "f1dd873056c267a14a1bd695f376d527eb5107256e35791e41f9aae5d5efe687",
             "type": "bin"
         },
         {
             "path": "bin/CST.pck",
-            "sha256": "76425e12872fa6c54528a15a80df26c5c1d302fd12e05825a44abb2aae4e8a8c",
+            "sha256": "465e01a66a0d4fce80b1a68bf7004e13d7d71d961bdb02c83d8ede47000e06bc",
             "type": "bin"
         },
         {
@@ -91,5 +91,5 @@
             "type": "bin"
         }
     ],
-    "version": "0.2.81.0"
+    "version": "0.2.87.0"
 }
