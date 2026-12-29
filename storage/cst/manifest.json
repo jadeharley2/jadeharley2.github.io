@@ -2,7 +2,7 @@
     "files": [
         {
             "path": "data/core.data.zip",
-            "sha256": "b658ae11b747bc92f77bab33762a9d5ff087b0dfafc566b762ef108676f973f6",
+            "sha256": "c72303ea1d9ae61be7883e8c739fbafc5ac6e3734f3ff018ff4aa620ca81b043",
             "type": "module"
         },
         {
@@ -22,12 +22,12 @@
         },
         {
             "path": "data/core.models.zip",
-            "sha256": "0c40eadd2b02ea00b3993b8cf717e6a25c5b7cfbef8501f1c2e5c183bf9502c8",
+            "sha256": "1fcfe7e06d026d18fc25091880e996c6bee906deb1cd01dfcd73a339bfb41887",
             "type": "module"
         },
         {
             "path": "data/core.scenes.zip",
-            "sha256": "3117b451a228f3b575cf0459ba0d19612741e0ceeea2101639bc0df30a9efc3a",
+            "sha256": "517e8095055d61cf66906d055526a7ca630daaefd761578c4d13715f4cf9a733",
             "type": "module"
         },
         {
@@ -37,17 +37,17 @@
         },
         {
             "path": "bin/CST.console.exe",
-            "sha256": "a62e94a7a368bc7ff109d1c123b5321594222556cf24f5d4450006aa6a45e7c4",
+            "sha256": "594d67d016be56659daa1f7e43c4747803e84b8ac4d1ae380860ef64e3a97db6",
             "type": "bin"
         },
         {
             "path": "bin/CST.exe",
-            "sha256": "2c703eb3d22d70792d8ce74c1aa42472c44fd28787c4828689c8c000d9eb29bd",
+            "sha256": "b39c1b2123716e58e03a25496ecc57e008de0676039291e83527b3fec1e265a1",
             "type": "bin"
         },
         {
             "path": "bin/CST.pck",
-            "sha256": "754edb6b23700f4cb4373fb9f5deb5029a2c47b9c91b9fb051927903ac10e518",
+            "sha256": "a277f0dcf79a8e9f951478ff988df8c23cac9ed1fd5cfce6c510a68446a6bbec",
             "type": "bin"
         },
         {
@@ -91,5 +91,5 @@
             "type": "bin"
         }
     ],
-    "version": "0.2.90.0"
+    "version": "0.2.91.0"
 }
